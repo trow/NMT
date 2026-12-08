@@ -1,0 +1,354 @@
+/*************************************************************************
+ * Nameless Melody Inn-Traveler V2.1
+ **************************************************************************/
+BACKUP ~NMT/backup~
+AUTHOR ~Macholy~ 
+
+AUTO_TRA ~NMT/%s~
+README ~NMT/%s/Readme.TXT~
+LANGUAGE ~Simplified Chinese~ 
+         ~SChinese~ 
+         ~NMT/tra/SChinese/setup.tra~
+LANGUAGE ~Traditional Chinese~ 
+         ~TChinese~ 
+         ~NMT/tra/TChinese/setup.tra~
+
+BEGIN @0
+
+//ItemGive
+
+//BAM
+COPY ~NMT/bam~     ~override~
+//BMP
+COPY ~NMT/M_TRS.bmp~     ~override/M_TRS.bmp~
+COPY ~NMT/M_TRL.bmp~     ~override/M_TRL.bmp~
+//ITM
+COPY ~NMT/Itm/M_TRIP01.itm~      ~override/M_TRIP01.itm~
+SAY NAME1    @100
+SAY NAME2    @102
+SAY UNIDENTIFIED_DESC   @101
+SAY IDENTIFIED_DESC   @103
+
+COPY ~NMT/Itm/M_TRIS01.itm~      ~override/M_TRIS01.itm~
+SAY NAME1    @104
+SAY NAME2    @106
+SAY UNIDENTIFIED_DESC    @105
+SAY IDENTIFIED_DESC    @107
+
+COPY ~NMT/Itm/M_TRIS02.itm~      ~override/M_TRIS02.itm~
+SAY NAME1    @108
+SAY NAME2    @110
+SAY UNIDENTIFIED_DESC    @109
+SAY IDENTIFIED_DESC    @111
+
+COPY ~NMT/Itm/M_TRIS03.itm~      ~override/M_TRIS03.itm~
+SAY NAME1    @112
+SAY NAME2    @114
+SAY UNIDENTIFIED_DESC    @113
+SAY IDENTIFIED_DESC    @115
+
+COPY ~NMT/Itm/M_TRIS04.itm~      ~override/M_TRIS04.itm~
+SAY NAME1    @116
+SAY NAME2    @118
+SAY UNIDENTIFIED_DESC    @117
+SAY IDENTIFIED_DESC    @119
+
+COPY ~NMT/Itm/M_TRIP02.itm~      ~override/M_TRIP02.itm~
+SAY NAME1    @120
+SAY NAME2    @122
+SAY UNIDENTIFIED_DESC    @121
+SAY IDENTIFIED_DESC    @123
+
+COPY ~NMT/Itm/M_TRIP03.itm~      ~override/M_TRIP03.itm~
+SAY NAME1    @124
+SAY NAME2    @126
+SAY UNIDENTIFIED_DESC    @125
+SAY IDENTIFIED_DESC    @127
+
+COPY ~NMT/Itm/M_TRIS05.itm~      ~override/M_TRIS05.itm~
+SAY NAME1    @128
+SAY NAME2    @130
+SAY UNIDENTIFIED_DESC   @129
+SAY IDENTIFIED_DESC    @131
+
+COPY ~NMT/Itm/M_TRIP04.itm~      ~override/M_TRIP04.itm~
+SAY NAME1    @132
+SAY NAME2    @134
+SAY UNIDENTIFIED_DESC    @133
+SAY IDENTIFIED_DESC    @135
+
+COPY ~NMT/Itm/M_TRIP05.itm~      ~override/M_TRIP05.itm~
+SAY NAME1    @136
+SAY NAME2    @138
+SAY UNIDENTIFIED_DESC    @137
+SAY IDENTIFIED_DESC    @139
+
+//WINE
+
+COPY ~NMT/Itm/M_TRIF01.itm~      ~override/M_TRIF01.itm~
+  SAY NAME2     @200
+  SAY DESC      @201
+
+
+COPY ~NMT/Itm/M_TRIF02.itm~      ~override/M_TRIF02.itm~
+  SAY NAME2     @202
+  SAY DESC      @203
+
+COPY ~NMT/Itm/M_TRIF03.itm~      ~override/M_TRIF03.itm~
+  SAY NAME2     @204
+  SAY DESC      @205
+
+COPY ~NMT/Itm/M_TRIF04.itm~      ~override/M_TRIF04.itm~
+  SAY NAME2     @206
+  SAY DESC      @207
+
+COPY ~NMT/Itm/M_TRIF05.itm~      ~override/M_TRIF05.itm~
+  SAY NAME2     @208
+  SAY DESC      @209
+
+COPY ~NMT/Itm/M_TRIF06.itm~      ~override/M_TRIF06.itm~
+  SAY NAME2     @210
+  SAY DESC      @211
+
+COPY ~NMT/Itm/M_TRIF07.itm~      ~override/M_TRIF07.itm~
+  SAY NAME2     @212
+  SAY DESC      @213
+
+COPY ~NMT/Itm/M_TRIF08.itm~      ~override/M_TRIF08.itm~
+  SAY NAME2     @214
+  SAY DESC      @215
+
+COPY ~NMT/Itm/M_TRIF09.itm~      ~override/M_TRIF09.itm~
+  SAY NAME2     @216
+  SAY DESC      @217
+
+COPY ~NMT/Itm/M_TRIF0A.itm~      ~override/M_TRIF0A.itm~
+  SAY NAME2     @218
+  SAY DESC      @219
+
+COPY ~NMT/Itm/M_TRIF0B.itm~      ~override/M_TRIF0B.itm~
+  SAY NAME2     @220
+  SAY DESC      @221
+
+COPY ~NMT/Itm/M_TRIF0C.itm~      ~override/M_TRIF0C.itm~
+  SAY NAME2     @222
+  SAY DESC      @223
+
+COPY ~NMT/Itm/M_TRIF0D.itm~      ~override/M_TRIF0D.itm~
+  SAY NAME2     @224
+  SAY DESC      @225
+
+COPY ~NMT/Itm/M_TRIF0E.itm~      ~override/M_TRIF0E.itm~
+  SAY NAME2     @226
+  SAY DESC      @227
+
+COPY ~NMT/Itm/M_TRIF0F.itm~      ~override/M_TRIF0F.itm~
+  SAY NAME2     @228
+  SAY DESC      @229
+
+COPY ~NMT/Itm/M_TRIF0G.itm~      ~override/M_TRIF0G.itm~
+  SAY NAME2     @230
+  SAY DESC      @231
+
+COPY ~NMT/Itm/M_TRIF0H.itm~      ~override/M_TRIF0H.itm~
+  SAY NAME2     @232
+  SAY DESC      @233
+
+COPY ~NMT/Itm/M_TRIF0I.itm~      ~override/M_TRIF0I.itm~
+  SAY NAME2     @234
+  SAY DESC      @235
+
+COPY ~NMT/Itm/M_TRIF0J.itm~      ~override/M_TRIF0J.itm~
+  SAY NAME2     @236
+  SAY DESC      @237
+
+
+COPY ~NMT/Itm/M_TRIF0K.itm~      ~override/M_TRIF0K.itm~
+  SAY NAME2     @238
+  SAY DESC      @239
+
+COPY ~NMT/Itm/M_TRIF0L.itm~      ~override/M_TRIF0L.itm~
+  SAY NAME2     @240
+  SAY DESC      @241
+ 
+COPY ~NMT/Itm/M_TRIF0M.itm~      ~override/M_TRIF0M.itm~
+  SAY NAME2     @242
+  SAY DESC      @243
+
+COPY ~NMT/Itm/M_TRIF0N.itm~      ~override/M_TRIF0N.itm~
+  SAY NAME2     @244
+  SAY DESC      @245
+
+//change
+COPY_EXISTING ~FRIEND.sto~      ~override/FRIEND.sto~
+
+   ADD_STORE_ITEM ~M_TRIF0D~  #10 #0 #0 ~IDENTIFIED~ #3 
+   ADD_STORE_ITEM ~M_TRIF05~  #1 #0 #0 ~IDENTIFIED~ #12 
+   ADD_STORE_ITEM ~M_TRIF0B~  #10 #0 #0 ~IDENTIFIED~ #3
+   ADD_STORE_ITEM ~M_TRIF0C~  #1 #0 #0 ~IDENTIFIED~ #3
+   ADD_STORE_ITEM ~M_TRIF01~  #10 #0 #0 ~IDENTIFIED~ #1
+   ADD_STORE_ITEM ~M_TRIF09~   #1 #0 #0 ~IDENTIFIED~ #3
+
+COPY_EXISTING ~BDBART01.sto~      ~override/BDBART01.sto~
+
+   ADD_STORE_ITEM ~M_TRIF06~  #10 #0 #0 ~IDENTIFIED~ #3 
+   ADD_STORE_ITEM ~M_TRIF05~  #1 #0 #0 ~IDENTIFIED~ #12 
+   ADD_STORE_ITEM ~M_TRIF02~  #10 #0 #0 ~IDENTIFIED~ #3
+   ADD_STORE_ITEM ~M_TRIF07~  #10 #0 #0 ~IDENTIFIED~ #3
+   ADD_STORE_ITEM ~M_TRIF01~  #10 #0 #0 ~IDENTIFIED~ #1
+   ADD_STORE_ITEM ~M_TRIF08~   #0 #0 #0 ~IDENTIFIED~ #1
+
+COPY_EXISTING ~BERNARD.sto~      ~override/BERNARD.sto~
+
+   ADD_STORE_ITEM ~M_TRIF02~  #10 #0 #0 ~IDENTIFIED~ #3 
+   ADD_STORE_ITEM ~M_TRIF05~  #1 #0 #0 ~IDENTIFIED~ #12 
+   ADD_STORE_ITEM ~M_TRIF0A~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF0M~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF09~  #1 #0 #0 ~IDENTIFIED~ #12
+
+COPY_EXISTING ~BERNARD2.sto~      ~override/BERNARD2.sto~
+
+   ADD_STORE_ITEM ~M_TRIF02~  #10 #0 #0 ~IDENTIFIED~ #3 
+   ADD_STORE_ITEM ~M_TRIF05~  #1 #0 #0 ~IDENTIFIED~ #12 
+   ADD_STORE_ITEM ~M_TRIF0A~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF0M~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF09~  #1 #0 #0 ~IDENTIFIED~ #12
+
+COPY_EXISTING ~BERNARD3.sto~      ~override/BERNARD3.sto~
+
+   ADD_STORE_ITEM ~M_TRIF02~  #10 #0 #0 ~IDENTIFIED~ #3 
+   ADD_STORE_ITEM ~M_TRIF05~  #1 #0 #0 ~IDENTIFIED~ #12 
+   ADD_STORE_ITEM ~M_TRIF0A~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF0M~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF09~  #1 #0 #0 ~IDENTIFIED~ #12
+
+COPY_EXISTING ~BERNARD4.sto~      ~override/BERNARD4.sto~
+
+   ADD_STORE_ITEM ~M_TRIF02~  #10 #0 #0 ~IDENTIFIED~ #3 
+   ADD_STORE_ITEM ~M_TRIF05~  #1 #0 #0 ~IDENTIFIED~ #12 
+   ADD_STORE_ITEM ~M_TRIF0A~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF0M~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF09~  #1 #0 #0 ~IDENTIFIED~ #12
+
+COPY_EXISTING ~BERNARD5.sto~      ~override/BERNARD5.sto~
+
+   ADD_STORE_ITEM ~M_TRIF02~  #10 #0 #0 ~IDENTIFIED~ #3 
+   ADD_STORE_ITEM ~M_TRIF05~  #1 #0 #0 ~IDENTIFIED~ #12 
+   ADD_STORE_ITEM ~M_TRIF0A~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF0M~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF09~  #1 #0 #0 ~IDENTIFIED~ #12
+
+COPY_EXISTING ~BERNARD6.sto~      ~override/BERNARD6.sto~
+
+   ADD_STORE_ITEM ~M_TRIF02~  #10 #0 #0 ~IDENTIFIED~ #3 
+   ADD_STORE_ITEM ~M_TRIF05~  #1 #0 #0 ~IDENTIFIED~ #12 
+   ADD_STORE_ITEM ~M_TRIF0A~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF0M~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF09~  #1 #0 #0 ~IDENTIFIED~ #12
+
+COPY_EXISTING ~BINNKEEP.sto~      ~override/BINNKEEP.sto~
+
+   ADD_STORE_ITEM ~M_TRIF02~  #10 #0 #0 ~IDENTIFIED~ #3 
+   ADD_STORE_ITEM ~M_TRIF05~  #1 #0 #0 ~IDENTIFIED~ #12 
+   ADD_STORE_ITEM ~M_TRIF01~  #10 #0 #0 ~IDENTIFIED~ #1
+   ADD_STORE_ITEM ~M_TRIF0B~  #10 #0 #0 ~IDENTIFIED~ #3
+   ADD_STORE_ITEM ~M_TRIF04~   #0 #0 #0 ~IDENTIFIED~ #1
+
+COPY_EXISTING ~TYPE3.sto~      ~override/TYPE3.sto~
+
+   ADD_STORE_ITEM ~M_TRIF02~  #10 #0 #0 ~IDENTIFIED~ #3 
+   ADD_STORE_ITEM ~M_TRIF05~  #1 #0 #0 ~IDENTIFIED~ #12 
+   ADD_STORE_ITEM ~M_TRIF0A~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF0M~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF09~  #1 #0 #0 ~IDENTIFIED~ #12
+
+COPY_EXISTING ~HENDAK.sto~      ~override/HENDAK.sto~
+
+   ADD_STORE_ITEM ~M_TRIF02~  #10 #0 #0 ~IDENTIFIED~ #3 
+   ADD_STORE_ITEM ~M_TRIF05~  #1 #0 #0 ~IDENTIFIED~ #12 
+   ADD_STORE_ITEM ~M_TRIF0A~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF0M~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF09~  #1 #0 #0 ~IDENTIFIED~ #12
+
+COPY_EXISTING ~INN2616.sto~      ~override/INN2616.sto~
+
+   ADD_STORE_ITEM ~M_TRIF05~  #1 #0 #0 ~IDENTIFIED~ #12 
+   ADD_STORE_ITEM ~M_TRIF04~  #1 #0 #0 ~IDENTIFIED~ #12 
+   ADD_STORE_ITEM ~M_TRIF0G~  #10 #0 #0 ~IDENTIFIED~ #3
+   ADD_STORE_ITEM ~M_TRIF0K~  #10 #0 #0 ~IDENTIFIED~ #3
+   ADD_STORE_ITEM ~M_TRIF0B~  #10 #0 #0 ~IDENTIFIED~ #3
+
+COPY_EXISTING ~INN3304.sto~      ~override/INN3304.sto~
+
+   ADD_STORE_ITEM ~M_TRIF07~  #10 #0 #0 ~IDENTIFIED~ #3 
+   ADD_STORE_ITEM ~M_TRIF0H~  #1 #0 #0 ~IDENTIFIED~ #3 
+   ADD_STORE_ITEM ~M_TRIF0A~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF06~  #10 #0 #0 ~IDENTIFIED~ #3
+
+COPY_EXISTING ~INN3351.sto~      ~override/INN3351.sto~
+
+   ADD_STORE_ITEM ~M_TRIF06~  #10 #0 #0 ~IDENTIFIED~ #3 
+   ADD_STORE_ITEM ~M_TRIF0L~  #10 #0 #0 ~IDENTIFIED~ #3 
+   ADD_STORE_ITEM ~M_TRIF01~  #10 #0 #0 ~IDENTIFIED~ #1
+   ADD_STORE_ITEM ~M_TRIF0E~  #10 #0 #0 ~IDENTIFIED~ #3
+
+COPY_EXISTING ~SARBAR01.sto~      ~override/SARBAR01.sto~
+
+   ADD_STORE_ITEM ~M_TRIF02~  #10 #0 #0 ~IDENTIFIED~ #3 
+   ADD_STORE_ITEM ~M_TRIF05~  #1 #0 #0 ~IDENTIFIED~ #12 
+   ADD_STORE_ITEM ~M_TRIF0J~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF04~  #1 #0 #0 ~IDENTIFIED~ #12
+
+COPY_EXISTING ~AMBAR01.sto~      ~override/AMBAR01.sto~
+
+   ADD_STORE_ITEM ~M_TRIF02~  #10 #0 #0 ~IDENTIFIED~ #3 
+   ADD_STORE_ITEM ~M_TRIF01~  #10 #0 #0 ~IDENTIFIED~ #1 
+   ADD_STORE_ITEM ~M_TRIF0B~  #10 #0 #0 ~IDENTIFIED~ #3
+   ADD_STORE_ITEM ~M_TRIF04~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF03~  #1 #0 #0 ~IDENTIFIED~ #12
+
+COPY_EXISTING ~UDDROW23.sto~      ~override/UDDROW23.sto~
+
+   ADD_STORE_ITEM ~M_TRIF0N~  #1 #0 #0 ~IDENTIFIED~ #3 
+   ADD_STORE_ITEM ~M_TRIF0I~  #1 #0 #0 ~IDENTIFIED~ #3
+
+COPY_EXISTING ~GORCH.sto~      ~override/GORCH.sto~
+
+   ADD_STORE_ITEM ~M_TRIF0B~  #10 #0 #0 ~IDENTIFIED~ #3 
+   ADD_STORE_ITEM ~M_TRIF01~  #10 #0 #0 ~IDENTIFIED~ #1 
+   ADD_STORE_ITEM ~M_TRIF0D~  #10 #0 #0 ~IDENTIFIED~ #3
+   ADD_STORE_ITEM ~M_TRIF05~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF0E~  #10 #0 #0 ~IDENTIFIED~ #3
+   ADD_STORE_ITEM ~M_TRIF0F~  #1 #0 #0 ~IDENTIFIED~ #12
+   ADD_STORE_ITEM ~M_TRIF08~  #1 #0 #0 ~IDENTIFIED~ #3
+
+COPY ~NMT/Itm/misc1a.itm~      ~override/misc1a.itm~
+  SAY NAME2     @246
+  SAY DESC      @247
+  
+COPY ~NMT/Itm/misc61.itm~      ~override/misc61.itm~
+  SAY NAME2     @248
+  SAY DESC      @249
+
+COPY ~NMT/Itm/misc97.itm~      ~override/misc97.itm~
+  SAY NAME2     @250
+  SAY DESC      @251
+//STO
+COPY ~NMT/Sto/M_Travel.sto~   ~override/M_Travel.sto~
+SAY NAME2 @50
+
+COMPILE ~NMT/dlg/M_TRCP.d~
+USING ~~
+
+COPY ~NMT/cre/M_TRCP.cre~ ~override/M_TRCP.cre~
+SAY NAME1 @1
+SAY NAME2 @1
+
+EXTEND_BOTTOM ~AR6704.bcs~ ~NMT/baf/M_TRBG1.baf~
+EXTEND_BOTTOM ~AR0406.bcs~ ~NMT/baf/M_TRBG2.baf~
+EXTEND_BOTTOM ~AR5003.bcs~ ~NMT/baf/M_tRbgtob.baf~
+EXTEND_TOP ~ARAM00.bcs~ ~NMT/baf/M_TRIP02.baf~
+EXTEND_TOP ~AR0602.bcs~ ~NMT/baf/M_TRIP02G.baf~
+//BCS
+COPY ~NMT/bcs~     ~override~
+REPLACE ~1000~ @1000 REPLACE ~1001~ @1001 REPLACE ~1002~ @1002 REPLACE ~1003~ @1003

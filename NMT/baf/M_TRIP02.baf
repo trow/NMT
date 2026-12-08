@@ -1,0 +1,10 @@
+IF
+Global("M_TRIP02","Global",1)
+Global("m_travel","GLOBAL",1)
+Global("M_TRIP02G","Global",0)
+PartyHasItem("M_TRIP02")
+THEN
+  RESPONSE #100
+  SETGlobal("M_TRIP02G","Global",1)
+    Continue()
+END

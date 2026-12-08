@@ -1,0 +1,9 @@
+IF
+Global("m_tTOBExists","AR5003",0)
+!Global("M_travel","GLOBAL",-1)
+THEN
+	RESPONSE #100
+SETGlobal("m_tTOBExists","AR5003",1)
+		CreateCreatureDoor("m_tRCP",[865.546],3)
+END
+

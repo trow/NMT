@@ -1,0 +1,8 @@
+IF
+	Global("m_tbg1Exists","AR6704",0)
+!Global("M_travel","GLOBAL",-1)
+THEN
+	RESPONSE #100
+		SetGlobal("m_tbg1Exists","AR6704",1)
+		CreateCreature("m_TRCP",[710.624],3)
+END
