@@ -4,7 +4,7 @@
 BACKUP ~NMT/backup~
 AUTHOR ~Macholy~ 
 
-AUTO_TRA ~NMT/%s~
+AUTO_TRA ~NMT/tra/%s~
 README ~NMT/%s/Readme.TXT~
 LANGUAGE ~Simplified Chinese~ 
          ~SChinese~ 
@@ -12,6 +12,9 @@ LANGUAGE ~Simplified Chinese~
 LANGUAGE ~Traditional Chinese~ 
          ~TChinese~ 
          ~NMT/tra/TChinese/setup.tra~
+LANGUAGE ~Polish (by my_summertime, SoM Membress, part of CoB Clan)~
+         ~Polish~
+         ~NMT/tra/Polish/setup.tra~
 
 BEGIN @0
 

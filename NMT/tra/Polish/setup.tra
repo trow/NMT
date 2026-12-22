@@ -1,0 +1,384 @@
+@0    = ~Nameless Melody Inn: Traveler mod do EET~
+@1    = ~Wędrowiec~
+@50    = ~Zbiory Wędrowca~
+
+@100    = ~Kropla krwi~
+@101    = ~Krzepnąca kropla krwi.~
+@102    = ~Amulet serca~
+@103    = ~Ta błyszcząca kropla krwi jest twarda i gładka niczym perła. Kiedy położy się ją na języku, natychmiast się rozpuszcza, wnika w krwiobieg postaci i dochodzi do serca.
+
+Amulet serca jest ma znacznie mocniejsze działanie niż amulety skrzepu i krwi. Natychmiast leczy znaczną liczbę ran, nawet jeśli są to poważne lub krytyczne obrażenia. Poza tym, osoba, która go spożyła, otrzyma zastrzyk energii, likwidujący wszelkie oznaki zmęczenia.
+
+PARAMETRY:
+
+Specjalne:
+– Przywraca 27 punktów życia
+– Usuwa zmęczenie
+– Odporność na obrażenia sieczne: +10%
+– Odporność na obrażenia kłute: +20%
+– Czas działania: 2 rundy
+
+Waga: 0~
+@104    = ~Paliczek~
+@105    = ~Ten niewielki paliczek wydaje się mieć w sobie coś szczególnego.~
+@106    = ~Amulet z kości~
+@107    = ~Ten amulet ze starej kości palcowej został wydrążony, a na jego powierzchni wyryto maleńkie symbole. Aby go użyć, należy przełamać kość na pół.
+
+Po przełamaniu, amulet z kości wzmacnia szkielet posiadacza i chroni przed złamaniami oraz pęknięciami. Amulet poprawia ogólnie klasę pancerza używającej go osoby i daje dodatkową odporność na ataki obuchowe.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +2
+– Klasa Pancerza: +2 przeciw broniom obuchowym
+– Odporność na obrażenia obuchowe: +15%
+– Czas działania: 2 rundy
+
+Waga: 0~
+@108    = ~Trupia mucha~
+@109    = ~To nienaruszona trupia mucha.~
+@110    = ~Amulet z trupiej muchy~
+@111    = ~Trupia mucha wygląda jakby była zamrożona; jest chyba martwa, ale nie możesz być tego pewien. Magia zawarta w amulecie zostaje wyzwolona gdy owad zostanie zjedzony. Po połknięciu, osoba która to zrobiła zaczyna odczuwać straszne nudności... a w kilka chwil później z jej nosa i ust wylatuje chmara insektów. Jeśli zaczarowana osoba zdoła opanować nerwy, może wysłać chmurę owadów na przeciwnika.
+
+PARAMETRY:
+
+Specjalne:
+– Pozwala rzucić czar „Plaga owadów”
+
+Waga: 0~
+@112    = ~Truchło czaszkoszczura~
+@113    = ~Możesz mieć pewność, że jest martwy.~
+@114    = ~Amulet z czaszkoszczura~
+@115    = ~Ciało tego czaszkoszczura zostało specjalnie przygotowane: jego wnętrzności zostały wypróżnione, a na ich miejsce wsadzono różnorakie zioła i kawałki papirusu z tajemnymi symbolami.
+
+Kiedy amulet zostanie spożyty, osoba, która to zrobiła uzyska chwilowe zwiększenie swych zdolności intelektualnych oraz percepcji. Czuje się jakby patrzyła kilkoma parami oczu i jednocześnie korzystała z kilku umysłów... uczucie te przez chwilę oszałamia, ale nie ma innych groźnych efektów ubocznych.
+
+PARAMETRY:
+
+Specjalne:
+– Znajdowanie pułapek: +5%
+– Wiedza: +5
+– Inteligencja: +1
+– Czas działania: 10 rund
+
+Waga: 0~
+@116    = ~Truchło karalucha~
+@117    = ~Owad budzący odrazę bez względu na to, czy jest żywy, czy martwy.~
+@118    = ~Amulet z karalucha~
+@119    = ~Karaluchy są w Sferach równie pospolite co inne ścierwojady. Chitynowy pancerz tego karalucha został upstrzony farbą i pokryty nikłymi tajemnymi symbolami. Magia zawarta w amulecie zostaje wyzwolona gdy karakan zostanie zjedzony.
+
+Po połknięciu, osoba, która to zrobiła, zyskuje chwilową ochronę karalucha. Jej skóra twardnieje, stając się tak mocna jak kolczuga. Poza tym, zaczarowana osoba otrzymuje dodatkową ochronę przed atakami obuchowymi.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +4
+– Klasa Pancerza: +2 przeciw broniom obuchowym
+– Odporność na obrażenia obuchowe: +10%
+– Czas działania: 2 rundy
+
+Waga: 0~
+@120    = ~Wino~
+@121    = ~Brunatny płyn roztaczający kuszący aromat.~
+@122    = ~Sercowino z Klątwy~
+@123    = ~Bogaty, owocowy bukiet tego trunku zapiera dech w piersiach,również jego posmak nie pozostawia wiele do życzenia, spożycie zaś nie wprawia w najmniejsze nawet otumanienie. Pędzone jest z ostrorośli przez braci Cilenei, którzy jak oka w głowie strzegą sekretu jego receptury.
+
+Samą butelkę opleciono prostym zaklęciem, dzięki czemu po opróżnieniu automatycznie się napełnia.
+
+PARAMETRY:
+
+Specjalne:
+– Działanie: nieznane
+– Zaspokojenie pragnienia: +6
+– Można użyć raz na 8 godzin
+
+Waga: 1~
+@124    = ~Wino~
+@125    = ~Butelka ciemnoczerwonego płynu, który wydaje się być chłodny w dotyku.~
+@126    = ~Arborejskie wino ogniste~
+@127    = ~Po włożeniu ognistych nasion do ust, te zaczynają wewnątrz pląsać i płonąć w chwili zetknięcia się ze śliną, nie raniąc jednak w najmniejszym stopniu. Gasi się je łykiem ognistego wina. To niezwykłe uczucie, a i smak samego trunku jest nie do opisania.
+
+Samą butelkę opleciono prostym zaklęciem, dzięki czemu po opróżnieniu automatycznie się napełnia.
+
+PARAMETRY:
+
+Specjalne:
+– Odporność na ogień: +100%
+– Rzuty obronne: +10 przeciw zionięciom
+– Czas działania: 5 rund
+– Zaspokojenie pragnienia: +6
+– Można użyć raz na 8 godzin
+
+Waga: 1~
+@128    = ~Lśniące nasiona~
+@129    = ~Te lśniące nasiona wydają się niezwykle łatwopalne.~
+@130    = ~Arborejskie nasiona ogniste~
+@131    = ~Te pochodzące z Arborei ogniste nasiona należy spożywać wraz ze słynnym ognistym winem. Są niezwykle łatwopalne, prawdopodobnie więc można znaleźć dla nich jakieś inne zastosowanie.
+
+PARAMETRY:
+
+Specjalne:
+– Zadaje 6k6 obrażeń od ognia w promieniu 15 metrów
+– Trafione cele otrzymują modyfikator -50% do odporności na ogień na 3 rundy
+– Ilość ładunków: 3
+
+Waga: 1~
+@132    = ~Butelka przezroczystego, bezbarwnego płynu~
+@133    = ~To wydaje się być zwykłą... wodą.~
+@134    = ~Woda ze Sfery Żywiołu Wody~
+@135    = ~Woda ta z wyglądu niczym nie różni się od zwykłej wody pitnej, została jednak zaczerpnięta z samego serca Sfery Żywiołu Wody. Gdy bierzesz mały łyk, słodki powiew przechodzi przez język i spływa wprost do żołądka. To najczystsza rzecz, jakiej kiedykolwiek przyszło ci skosztować – w porównaniu z nią każdy napitek z przeszłości wydaje się mętny i brudny. Lodowaty chłód tej wody potrafi uciszyć nawet najbardziej wzburzone emocje.
+
+Flaszę opleciono zaklęciem, które sprawia, że opróżniona powoli napełnia się ponownie.
+
+PARAMETRY:
+
+Specjalne:
+– Neutralizacja trucizny
+– Regeneracja punktów życia: 12/sekundę
+– Tarcza umysłu
+– Czas działania: 5 rund
+– Zaspokojenie pragnienia: +8
+– Można użyć raz na 8 godzin
+
+Waga: 1~
+@136    = ~Butelka trunku~
+@137    = ~Butelka parzy w dłonie, jakby dopiero co wyciągnięto ją z ogniska. Z szyjki unoszą się gorące opary alkoholu, a ty zastanawiasz się, czy warto ryzykować wypicie jej zawartości.~
+@138    = ~Baatoriańska whisky~
+@139    = ~Ten trunek pochodzi z samego Baator. Wydobywające się z szyjki dymiące opary uderzają silną wonią bimbru. Na pierwszy rzut oka zawartość przypomina wrzącą urynę, ale jej aromat okazuje się niepokojąco kuszący. Choć wysoka temperatura naczynia jest niemal nie do zniesienia, przezwyciężasz opór i bierzesz potężny łyk. W tej samej chwili piekący ból rozlewa się z ust przez gardło i żołądek na całe ciało. Czujesz, jakby ogień trawił cię od środka, a jednak to cierpienie ma w sobie niesamowitą słodycz.
+
+PARAMETRY:
+
+Specjalne:
+– Działanie: nieznane
+
+Waga: 1~
+@200    = ~Evermead~
+@201    = ~Wino z Evermeet to trunek elficki. Ten magiczny, rubinowy płyn powstaje w wyniku destylacji na poły dojrzałych letnich owoców w pełnym słońcu. Ciecz mieniąca się złotymi drobinami odznacza się niezwykłą gładkością oraz pełnym, tęczowym bukietem.
+
+PARAMETRY:
+
+Waga: 1~
+@202    = ~Wywar Złote Piaski~
+@203    = ~Trunek ten w słabym świetle mieni się bursztynowym blaskiem, kusząc niczym płynne złoto.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +1
+
+Waga: 1~
+@204    = ~Żmijowe piwo~
+@205    = ~Żmijowe piwo, słynące ze swojego niepowtarzalnego, słodowego aromatu.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +6
+
+Waga: 1~
+@206    = ~Miód pitny~
+@207    = ~Niskoalkoholowy napój wytwarzany na bazie miodu, poddawany procesom fermentacji i leżakowania.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +6
+
+Waga: 1~
+@208    = ~Piwo ciemne gorzkie~
+@209    = ~Słodowy napój wytwarzany ze sfermentowanego żyta. To pełne, treściwe ale charakteryzuje się lekką goryczką oraz intensywnym, chmielowym posmakiem.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +6
+
+Waga: 1~
+@210    = ~Wino rubinowe z Wrót Zachodu~
+@211    = ~Wino czerwone, które swoją nazwę zawdzięcza barwie przypominającej drogocenny rubin. Ze względu na ponowne wyciskanie wytłoków jest bogaty w taninę, co nadaje mu głęboki, mocny smak.
+
+PARAMETRY:
+
+Waga: 1~
+@212    = ~Saerlooniańskie wino topazowe~
+@213    = ~Saerlooniańskie wino topazowe, najlepiej smakuje podawane po uprzednim schłodzeniu.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +1
+
+Waga: 1~
+@214    = ~Miód z Rassmusen~
+@215    = ~Specjalny miód pitny o znacznie wyższej zawartości alkoholu oraz cukru niż w przypadku tradycyjnych trunków tego typu.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +6
+
+Waga: 1~
+@216    = ~Piwo Cieniste~
+@217    = ~Butelka piwa Cienistego.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +6
+
+Waga: 1~
+@218    = ~Suz-Ale~
+@219    = ~Butelka Suz-Ale.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +6
+
+Waga: 1~
+@220    = ~Arabellańskie wino wytrawne~
+@221    = ~Butelka Arabellańskiego wina wytrawnego.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +1
+
+Waga: 1~
+@222    = ~Piwo Przysmak Elminstera~
+@223    = ~Piwo nazwane na cześć Elminstera, słynnego Wybrańca Bogini Magii w Faerûnie. Nie sposób jednak stwierdzić, czy ten trunek ma jakikolwiek rzeczywisty związek z jego szacowną osobą.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +6
+
+Waga: 1~
+@224    = ~Wino Aluryathańskie~
+@225    = ~Butelka wina Alurlyathańskiego.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +1
+
+Waga: 1~
+@226    = ~Berduskańskie czerwone wino~
+@227    = ~Butelka Berduskańskiego czerwonego wina.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +1
+
+Waga: 1~
+@228    = ~Gorzałka z Wan Fey~
+@229    = ~Butelka gorzałki z Wan Fey.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +6
+
+Waga: 1~
+@230    = ~Wino krwawe~
+@231    = ~Butelka wina krwawego.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +1
+
+Waga: 1~
+@232    = ~Najlepsze piwo z Luiren~
+@233    = ~Butelka najlepszego piwa z Luiren. Jest mocne, a przy tym stanowi obiekt pożądania każdego krasnoluda.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +6
+
+Waga: 1~
+@234    = ~Piwo ciemne mocne Tanagyra~
+@235    = ~Butelka piwa ciemnego mocnego Tanagyra.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +6
+
+Waga: 1~
+@236    = ~Piwo smoczy oddech~
+@237    = ~Butelka piwa smoczego oddechu.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +6
+
+Waga: 1~
+@238    = ~Wino ogniste~
+@239    = ~Butelka wina ognistego.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +1
+
+Waga: 1~
+@240    = ~Zimowe wino~
+@241    = ~Butelka zimowego wina.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +1
+
+Waga: 1~
+@242    = ~Bursztynowe piwo z Amn~
+@243    = ~Butelka tradycyjnego piwa, stanowiącego lokalny specjał Amn.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +6
+
+Waga: 1~
+@244    = ~Porter z Ciemnej Wyspy~
+@245    = ~Butelka portera z Ciemnej Wyspy. Gdy bierzesz głęboki łyk, nagle ogarnia cię niewytłumaczalne, głębokie poczucie melancholii.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +6
+
+Waga: 1~
+@246    = ~Butelka wina~
+@247    = ~Ten szlachetny trunek powstał z tłoczenia osobliwego, lśniącego szczepu winogron. Gdy bierzesz głęboki oddech nad kielichem, bolesne wspomnienia o dawno utraconej miłości nagle zalewają twój umysł, wyciskając łzy z oczu.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +1
+
+Waga: 1~
+@248    = ~Butelka wina~
+@249    = ~Na etykietce tej butelki wina napisano „Marsember Blush – Doskonały Rocznik” oraz wspomina się, że jest to „owocowy bukiet, doprawiony korzeniami, o aromacie rosy pokrywającej płatki kwiatów”. Winiarnie w Marsember są znane z upraw winogron, zawdzięczającym swoją sławę i jakość aromatycznemu morskiemu powietrzu Morza Spadających Gwiazd.
+
+PARAMETRY:
+
+Specjalne:
+– Zaspokojenie pragnienia: +1
+
+Waga: 1~
+@250    = ~Ciemne piwo Baalor De'Traniona~
+@251    = ~Ciemne piwo Baalor De'Traniona, z dodatkiem pieprzu dla wzmocnienia mocy.
+
+PARAMETRY:
+
+Waga: 8~
+////
+@1000    = ~Dzięki... jeszcze jedno, proszę.~
+@1001    = ~Ech... dlaczego ostatnio wszystko kończy się w ten sposób? (Wzdycha z rezygnacją, rzuca na ladę kilka złotych monet, po czym znika bez śladu w błysku białego światła...)~
+@1002    = ~Przykro mi. Mam własne sprawy na głowie i nie mogę z tobą podróżować.~
+@1003    = ~Ostrożnie... nie strąć mojego kufla.~
